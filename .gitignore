@@ -15,3 +15,6 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+
+# Claude Code — cấu hình cá nhân, không commit
+.claude/settings.local.json
